@@ -16,15 +16,15 @@ export function CTASection(): React.ReactElement {
       </p>
 
       <div className="mt-10 flex flex-wrap items-center justify-center gap-6">
-        <span className="hover:-translate-y-1 flex cursor-pointer items-center gap-2 text-foreground/60 text-sm transition-all duration-300">
+        <span className="flex cursor-pointer items-center gap-2 text-foreground/60 text-sm transition-all duration-300 hover:-translate-y-1">
           <i className="fi fi-sc-check-circle text-green-600" />
           No shit
         </span>
-        <span className="hover:-translate-y-1 flex cursor-pointer items-center gap-2 text-foreground/60 text-sm transition-all duration-300">
+        <span className="flex cursor-pointer items-center gap-2 text-foreground/60 text-sm transition-all duration-300 hover:-translate-y-1">
           <i className="fi fi-sc-check-circle text-green-600" />
           Quick meeting
         </span>
-        <span className="hover:-translate-y-1 flex cursor-pointer items-center gap-2 text-foreground/60 text-sm transition-all duration-300">
+        <span className="flex cursor-pointer items-center gap-2 text-foreground/60 text-sm transition-all duration-300 hover:-translate-y-1">
           <i className="fi fi-sc-check-circle text-green-600" />
           Perfect spot
         </span>
@@ -33,7 +33,7 @@ export function CTASection(): React.ReactElement {
       <div className="mt-16 flex items-center gap-5">
         <Button
           asChild
-          className="hover:-translate-y-1 transition-all duration-300 hover:scale-95"
+          className="transition-all duration-300 hover:-translate-y-1 hover:scale-95"
           size={"lg"}
         >
           <a

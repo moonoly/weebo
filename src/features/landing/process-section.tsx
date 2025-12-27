@@ -1,9 +1,9 @@
 import type * as React from "react";
 
-type Process = {
+interface Process {
   title: string;
   description: string;
-};
+}
 
 const processSteps: Process[] = [
   {
@@ -37,7 +37,7 @@ function ProcessItem({ step }: { step: Process }): React.ReactElement {
   const { title, description } = step;
 
   return (
-    <div className="group hover:-translate-y-1 flex w-full cursor-pointer flex-col rounded-2xl bg-surface p-1 transition-all duration-300">
+    <div className="group flex w-full cursor-pointer flex-col rounded-2xl bg-surface p-1 transition-all duration-300 hover:-translate-y-1">
       <div className="relative flex flex-col rounded-xl p-3">
         <div className="flex items-center gap-2">
           <h3 className="font-medium text-lg">{title}</h3>

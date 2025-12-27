@@ -11,7 +11,7 @@ export function DetailDialog(): React.ReactElement {
     <Dialog>
       <DialogTrigger asChild>
         <Button
-          className="hover:-translate-y-1 transition-all duration-300"
+          className="transition-all duration-300 hover:-translate-y-1"
           size={"lg"}
           variant={"text"}
         >

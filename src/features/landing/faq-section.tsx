@@ -6,10 +6,10 @@ import {
 } from "@shared/components/ui/accordion";
 import type * as React from "react";
 
-type FAQ = {
+interface FAQ {
   question: string;
   answer: string;
-};
+}
 
 const faqs: FAQ[] = [
   {
@@ -71,7 +71,7 @@ function FAQItem({
 
   return (
     <AccordionItem
-      className="hover:-rotate-y-2 transition-all duration-300 hover:scale-105"
+      className="transition-all duration-300 hover:-rotate-y-2 hover:scale-105"
       value={value}
     >
       <AccordionTrigger>{question}</AccordionTrigger>

@@ -2,9 +2,9 @@ import { Button } from "@shared/components/ui/button";
 import styles from "@shared/styles/globals.css?url";
 import { createRootRoute, HeadContent, Scripts } from "@tanstack/react-router";
 
-type RootComponentProps = {
+interface RootComponentProps {
   children: React.ReactNode;
-};
+}
 
 export const Route = createRootRoute({
   head: () => ({

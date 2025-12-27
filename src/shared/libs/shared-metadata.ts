@@ -1,9 +1,9 @@
-type MetaTagsInput = {
+interface MetaTagsInput {
   title: string;
   description: string;
   image?: string;
   keywords?: string;
-};
+}
 
 export function generateMetaTags({
   title,

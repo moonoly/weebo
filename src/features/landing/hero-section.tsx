@@ -1,10 +1,10 @@
 import { Button } from "@shared/components/ui/button";
 import { cx } from "tailwind-variants/lite";
 
-type GalleryItemProps = {
+interface GalleryItemProps {
   item: { image: string; label: string };
   className?: string;
-};
+}
 
 function GalleryItem({ item, className }: GalleryItemProps) {
   return (
@@ -68,7 +68,7 @@ export function HeroSection() {
       <div className="mt-16 flex tablet:flex-row flex-col items-center gap-5">
         <Button
           asChild
-          className="hover:-translate-y-1 transition-all duration-300 hover:scale-95"
+          className="transition-all duration-300 hover:-translate-y-1 hover:scale-95"
           size={"lg"}
           variant={"primary"}
         >
