@@ -6,7 +6,7 @@
     "dev": "vite dev",
     "build": "vite build",
     "preview": "vite preview",
-    "check": "ultracite fix && tsc",
+    "check": "ultracite fix --unsafe && tsc",
     "clean": "rm -rf build dist .nitro .tanstack .output"
   },
   "dependencies": {
